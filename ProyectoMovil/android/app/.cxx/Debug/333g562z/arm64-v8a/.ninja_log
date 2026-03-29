@@ -1,0 +1,20 @@
+# ninja log v5
+25	102	0	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/.cxx/Debug/333g562z/arm64-v8a/CMakeFiles/cmake.verify_globs	14c295f3accd872
+82	20925	7948654551175447	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b44758aac33b392a1bc2f722e98ceb87/components/safeareacontext/States.cpp.o	af44d3577f7413f8
+37	22134	7948654571749451	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/77fc605e224cf4d8c1e15cba698ef3a2/safeareacontext/EventEmitters.cpp.o	6b62cc566d6c86d7
+93	24043	7948654590857327	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/a809b38c4985f634d60968d89c0a84d5/codegen/jni/safeareacontext-generated.cpp.o	d75baebf09536700
+27	29760	7948654641153082	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/6be6df2375a7e38460d7e304dbbb4472/safeareacontext/RNCSafeAreaViewState.cpp.o	7713096036b6c1be
+3	29792	7948654629487333	CMakeFiles/appmodules.dir/OnLoad.cpp.o	5ccc0883e10b28b
+103	29812	7948654640437866	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/77fc605e224cf4d8c1e15cba698ef3a2/safeareacontext/ShadowNodes.cpp.o	7dce2d823b3f0013
+45	30495	7948654656248495	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b44758aac33b392a1bc2f722e98ceb87/components/safeareacontext/Props.cpp.o	f44034bfc0e69449
+70	31340	7948654664877154	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/77fc605e224cf4d8c1e15cba698ef3a2/safeareacontext/ComponentDescriptors.cpp.o	a01475fb8524fc93
+16	32355	7948654675129811	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/2ac8020af9f622b7a0d1cca87414458b/RNCSafeAreaViewShadowNode.cpp.o	b731bc977ab8df2c
+32357	32729	7948654678785600	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/build/intermediates/cxx/Debug/333g562z/obj/arm64-v8a/libreact_codegen_safeareacontext.so	6a02194da997e69c
+113	32853	7948654679974627	CMakeFiles/appmodules.dir/C_/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	a7cd25466cd3e1b6
+32854	33092	7948654682681812	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/build/intermediates/cxx/Debug/333g562z/obj/arm64-v8a/libappmodules.so	dc654161b52871bf
+39	106	0	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/.cxx/Debug/333g562z/arm64-v8a/CMakeFiles/cmake.verify_globs	14c295f3accd872
+8	77	0	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/.cxx/Debug/333g562z/arm64-v8a/CMakeFiles/cmake.verify_globs	14c295f3accd872
+13	75	0	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/.cxx/Debug/333g562z/arm64-v8a/CMakeFiles/cmake.verify_globs	14c295f3accd872
+19	65	0	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/.cxx/Debug/333g562z/arm64-v8a/CMakeFiles/cmake.verify_globs	14c295f3accd872
+90	237	0	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/.cxx/Debug/333g562z/arm64-v8a/CMakeFiles/cmake.verify_globs	14c295f3accd872
+28	80	0	C:/Users/Usuario/Desktop/prueba-movil/ProyectoMovil/android/app/.cxx/Debug/333g562z/arm64-v8a/CMakeFiles/cmake.verify_globs	14c295f3accd872
